@@ -1,0 +1,7 @@
+{
+  "name": "EyeFit",
+  "description": "An all-in-one application for personalized eyewear recommendations, eye health tracking, and seamless purchasing and maintenance of your glasses.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
